@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block title %}Admin Dashboard{% endblock %}
+
+{% block content %}
+<h2>Admin Dashboard</h2>
+
+<p>Welcome, Admin!</p>
+
+<ul>
+    <li><a href="#">Manage Doctors</a></li>
+    <li><a href="#">Manage Patients</a></li>
+    <li><a href="#">View Reports</a></li>
+    <li><a href="{{ url_for('other_pages') }}">Other Pages</a></li>
+</ul>
+
+{% endblock %}
